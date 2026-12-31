@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "core",
+    "platform",
+    "ui",
+]
+
+[workspace.dependencies]
+rusqlite = { version = "0.32", features = ["bundled", "bundled-full"] }
+blake3 = "1.5"
+image = "0.25"
+directories = "5.0"
+clipboard-rs = "0.2"
+global-hotkey = "0.6"
+interprocess = "2.2"
+gtk4 = "0.9"
