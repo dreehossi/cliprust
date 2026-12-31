@@ -1,0 +1,10 @@
+[package]
+name = "cliprust-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { workspace = true }
+blake3 = { workspace = true }
+image = { workspace = true }
+directories = { workspace = true }
