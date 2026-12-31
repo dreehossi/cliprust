@@ -1,0 +1,9 @@
+[package]
+name = "cliprust-ui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cliprust-core = { path = "../core" }
+cliprust-platform = { path = "../platform" }
+gtk4 = { workspace = true }
